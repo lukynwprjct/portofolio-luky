@@ -1,0 +1,28 @@
+# Backup dan build
+backup-*/
+backup/
+_build*.py
+_mb*.py
+_r*.py
+_part*.css
+_css_*.css
+_html_*.html
+_nav_*
+_marker.txt
+_build_marker.txt
+
+# Files yang tidak perlu
+*.log
+.env
+.env.*
+
+# Large binary/data
+vendor/
+3d-design/lithophane_preview.png
+PORTOFOLIO-HRD.pdf
+node_modules/
+portofolio-interaktif.html
+
+# OS
+.DS_Store
+Thumbs.db

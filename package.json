@@ -1,0 +1,11 @@
+{
+  "name": "portofolio-luky-irfandi",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Dependency manifest untuk portofolio statis Luky Irfandi.",
+  "dependencies": {
+    "@lottiefiles/dotlottie-wc": "0.12.2",
+    "rough-notation": "0.5.1",
+    "vanta": "0.5.24"
+  }
+}
