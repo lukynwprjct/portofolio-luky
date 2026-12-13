@@ -1240,6 +1240,31 @@ $("#contactForm").addEventListener("submit", e => {
   const text = `Halo Luky, saya ${name} (${email}).%0A%0A${msg}`;
   window.open(`https://wa.me/6285755970913?text=${encodeURI(text).replace(/%250A/g, "%0A")}`, "_blank", "noopener");
 });
+
+/* ============================================================
+   NAV MOBILE TOGGLE — drawer buka/tutup di layar kecil
+   ============================================================ */
+(function initNavMobile(){
+  const btn = document.getElementById("navMobBtn");
+  const menu = document.getElementById("navMobMenu");
+  if (!btn || !menu) return;
+  btn.addEventListener("click", () => {
+    const open = menu.classList.toggle("open");
+    btn.setAttribute("aria-expanded", String(open));
+  });
+  menu.querySelectorAll("a").forEach(a => {
+    a.addEventListener("click", () => {
+      menu.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    });
+  });
+  document.addEventListener("click", e => {
+    if (menu.classList.contains("open") && !e.target.closest(".nav")) {
+      menu.classList.remove("open");
+      btn.setAttribute("aria-expanded", "false");
+    }
+  });
+})();
 </script>
 </body>
 </html>
